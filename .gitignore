@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.whl
+*.dat
+*.bz2
+.vscode/
+.env
+shape_backup/
